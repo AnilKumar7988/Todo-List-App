@@ -1,8 +1,8 @@
-<!-- To-Do List Application -->
+*To-Do List Application*
 A simple To-Do List application built with React (Vite) that allows users to add, delete, edit, and mark tasks as completed. The project demonstrates the use of functional components, state management with useState, props, and event handling in React.
 
 
-<!-- Features -->
+*Features*
 Add new tasks
 
 Mark tasks as completed
@@ -13,14 +13,14 @@ Delete tasks
 
 Responsive and user-friendly UI with Tailwind CSS
 
-<!-- Technologies Used -->
+*Technologies Used*
 React (with Vite)
 
 JavaScript
 
 Tailwind CSS
 
-<!-- Installation & Setup -->
+*Installation & Setup*
     Clone the repository:
     git clone https://github.com/your-username/todo-list-app.git
 
@@ -37,7 +37,7 @@ Tailwind CSS
     http://localhost:5173/
     
 
-<!-- Usage  -->
+ *Usage *
 Type a task in the input box and press Add to create a task.
 
 Click on a task to mark it as completed.
